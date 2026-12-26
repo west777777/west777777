@@ -2,7 +2,7 @@
 
 Statistics & Data Science student at **CU Boulder** ('28, minors in Business and Economics). I like turning messy data into reporting people actually use.
 
-- 📊 **Claims Analytics Intern @ Armadillo** (Summer 2026): built an R Markdown reporting pipeline and Metabase dashboards for leadership, saving ~120 hours of manual reporting a year
+- 📊 **Claims Analytics & Reporting Intern @ Armadillo** (Summer 2026): built an R Markdown reporting pipeline and Metabase dashboards for leadership, saving ~120 hours of manual reporting a year
 - 🚀 **Co-Founder & Head of Digital Product @ 5th Gate Media**: websites and content strategy for local businesses in Louisville, KY
 - 🦬 **Vice President, Data Buffs**: CU Boulder's data science club
 - 🎓 Dean's List, Spring 2025
