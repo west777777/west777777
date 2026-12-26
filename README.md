@@ -1,4 +1,4 @@
-## Hi, I'm Westin 👋
+## About Me
 
 Statistics & Data Science student at **CU Boulder** ('28, minors in Business and Economics). I like turning messy data into reporting people actually use.
 
